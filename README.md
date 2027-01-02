@@ -1,6 +1,6 @@
 # 우리 반 교류 활동 준비
 
-해외 친구에게 보낼 환영 앨범을 AI 도구로 만드는 수행형 검사 웹앱입니다. 일곱 단계마다 성취수행 예시를 하나씩 측정합니다.
+해외 친구와 하는 교류 활동을 AI 도구로 준비해 보는 수행형 검사 웹앱입니다. Google 번역, Canva, Adobe Express, YouTube Shorts, Instagram 화면을 본뜬 다섯 단계로 되어 있고, 단계마다 성취수행 예시를 하나씩 측정합니다.
 
 - 주소: https://emelmusekor.github.io/webapp_v2/
 
@@ -8,9 +8,10 @@
 
 | 파일 | 내용 |
 |---|---|
-| `index.html`, `style.css` | 화면 |
-| `app.js` | 단계 이동, 저장, 1~7단계 활동 |
-| `module1_brand_*.js` | 단계별 화면과 문항 |
+| `index.html` | 화면 틀. 아래 세 파일을 차례로 불러옵니다 |
+| `module1_brand_core_v3.js` | 단계 목록, 단계 이동, 저장, 화면 모양 |
+| `module1_brand_q123_v3.js` | 1~3단계(번역, 그림 만들기, 사진 고치기) |
+| `module1_brand_q45_v3.js` | 4~5단계(동영상, 공유 전 점검) |
 
 ## 고치기
 
