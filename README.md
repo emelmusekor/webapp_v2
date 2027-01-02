@@ -1,6 +1,6 @@
 # 우리 반 교류 활동 준비
 
-해외 친구와 하는 교류 활동을 AI 도구로 준비해 보는 수행형 검사 웹앱입니다. Google 번역, Canva, Adobe Express, YouTube Shorts, Instagram 화면을 본뜬 다섯 단계로 되어 있고, 단계마다 성취수행 예시를 하나씩 측정합니다.
+해외 친구와 하는 교류 활동을 AI 도구로 준비해 보는 수행형 검사 웹앱입니다. Google 번역, Canva, Adobe Express, YouTube Shorts, Instagram 화면을 본뜬 다섯 단계로 되어 있고, 단계마다 성취수행 예시를 하나씩 측정합니다. 제출하면 그 단계에서 다시 생각할 질문이나 좋은 선택이었던 까닭이 나옵니다.
 
 - 주소: https://emelmusekor.github.io/webapp_v2/
 
